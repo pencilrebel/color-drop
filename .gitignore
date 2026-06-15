@@ -1,0 +1,19 @@
+# Build artifacts
+.build/
+.swiftpm/
+*.o
+
+# Packaged / signed outputs (regenerate with build-app.sh / make-dist.sh)
+ColorDrop.app/
+ColorDrop.zip
+dist/
+img/AppIcon.iconset/
+
+# Debug / scratch
+popover-debug.log
+
+# macOS
+.DS_Store
+
+# Internal dev/AI notes — keep local, do not publish
+CLAUDE.md

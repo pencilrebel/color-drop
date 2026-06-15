@@ -1,0 +1,61 @@
+========================================
+  Color Drop — how to open it first time
+========================================
+
+Color Drop is a tiny menu bar app that copies the colour of any pixel on
+your screen. It's safe, but because it isn't signed through Apple's paid
+program, macOS shows a warning the FIRST time you open it. This is normal.
+You only have to do this once.
+
+
+HOW TO OPEN IT (the easy way)
+-----------------------------
+1. Put "ColorDrop.app" in your Applications folder (or anywhere you like).
+2. RIGHT-CLICK (or Control-click) the app icon.
+3. Choose "Open" from the menu.
+4. A dialog appears with an "Open" button — click it.
+
+That's it. From now on it opens normally, just by double-clicking.
+
+
+IF YOU DON'T SEE AN "OPEN" BUTTON
+---------------------------------
+On newer macOS, do this instead:
+1. Double-click the app once. macOS will block it — that's expected.
+2. Open  System Settings  >  Privacy & Security.
+3. Scroll down. You'll see a line about "Color Drop was blocked".
+4. Click "Open Anyway", then confirm.
+
+
+FIRST RUN: SCREEN PERMISSION
+----------------------------
+The first time you use it, macOS asks for "Screen Recording" permission.
+The app needs this only to read the colour of the pixel under your cursor —
+it never records or sends anything anywhere.
+
+1. When asked, click "Open System Settings".
+2. Turn ON "Color Drop" under  Privacy & Security  >  Screen Recording.
+3. QUIT and reopen Color Drop (macOS only applies the change after a restart
+   of the app). Right-click the pencil in the menu bar > Exit, then open again.
+
+
+HOW TO USE IT
+-------------
+- Look for the white pencil icon in your menu bar (top-right of the screen).
+- Hold SHIFT and click anywhere on screen to copy that pixel's HEX colour.
+  Paste it (Cmd-V) into any app.
+- Left-click the pencil to see the colour as HEX / RGB / HSL. Click any value
+  to copy just that one.
+- Right-click the pencil and choose "Exit" to quit.
+
+Enjoy!
+
+
+----------------------------------------
+  pencilrebel.com
+----------------------------------------
+Color Drop is a free little freebie — share it around.
+
+DISCLAIMER: This app is provided "as is", with no warranty of any kind.
+You use it entirely at your own risk. I take no responsibility for any
+issues, data loss, or damage arising from its use.
